@@ -1,5 +1,6 @@
 # Good Nature Vibe Catalog MCP server
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/aiagentcycle-gnv-catalog-mcp-1t2kys?v=8c77b2a34767ac3a6c27a1d2e72da3f9)](https://m8ven.ai/mcp/aiagentcycle-gnv-catalog-mcp-1t2kys?s=readme)
 [![CI](https://github.com/aiagentcycle/gnv-catalog-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/aiagentcycle/gnv-catalog-mcp/actions/workflows/ci.yml)
 
 Read-only [Model Context Protocol](https://modelcontextprotocol.io) server for [goodnaturevibe.com](https://goodnaturevibe.com), the Dutch web shop of Good Nature Vibe.
